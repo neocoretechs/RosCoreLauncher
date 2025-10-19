@@ -1,6 +1,3 @@
-/**
- * 
- */
 package com.neocoretechs.roscore;
 
 import java.util.ArrayList;
@@ -15,11 +12,11 @@ import org.ros.node.NodeMainExecutor;
 
 /**
  * Start a ROS node, configure it, set it up, do things you want, then execute it after your custom setups.
+ * This merely wraps some ROSJavaLite core services.
  * Node.getInstance().setUp(commandLine[]);
  * do things
  * Node.getInstance().exec();
- * @author jg
- *
+ * @author Jonathan Groff Copyright (C) NeoCoreTechs 1997,2025
  */
 public class Node {
 	private static Node instance = null;
